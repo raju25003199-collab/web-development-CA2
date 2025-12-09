@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raju Singh — Portfolio</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ------------------------------------------------------
+   GLOBAL STYLES
+------------------------------------------------------ */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #eef2ff;
+  color: #1e293b;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1.5rem;
+}
+
+/* ------------------------------------------------------
+   NAVBAR
+------------------------------------------------------ */
+header {
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  color: white;
+  padding: 1rem 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+}
+
+.navbar a {
+  padding: .4rem .8rem;
+  border-radius: 10px;
+}
+
+.navbar a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ------------------------------------------------------
+   HOME / HERO SECTION
+------------------------------------------------------ */
+.hero {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-top: 1.5rem;
+  overflow: auto;
+}
+
+.hero img {
+  float: right;
+  width: 38%;
+  max-width: 340px;
+  border-radius: 14px;
+  margin-left: 1rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+@media(max-width: 750px) {
+  .hero img {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 1rem 0;
+  }
+}
+
+/* ------------------------------------------------------
+   ABOUT SECTION
+------------------------------------------------------ */
+.about {
+  background: #fff;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.about img {
+  float: left;
+  width: 180px;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+
+@media(max-width: 750px) {
+  .about img {
+    float: none;
+    width: 100%;
+    height: auto;
+    margin: 0 0 1rem;
+  }
+}
+
+/* ------------------------------------------------------
+   SKILLS SECTION
+------------------------------------------------------ */
+.skills-section {
+  margin-top: 2rem;
+}
+
+.skills-container {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.skill-card {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 12px;
+  border-left: 6px solid #3b82f6;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.08);
+}
+
+@media(min-width: 800px) {
+  .skills-container {
+    flex-direction: row;
+  }
+  .skill-card {
+    flex: 1;
+  }
+}
+
+/* ------------------------------------------------------
+   CONTACT FORM
+------------------------------------------------------ */
+.contact {
+  margin-top: 2rem;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+input, textarea {
+  width: 100%;
+  padding: .75rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #cdd5e1;
+}
+
+button {
+  background: #1e3a8a;
+  color: white;
+  padding: .8rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3b82f6;
+}
+
+/* ------------------------------------------------------
+   FOOTER
+------------------------------------------------------ */
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #475569;
+}
+</style>
+
+</head>
+<body>
+
+<!-- ------------------------------------------------------
+     NAVIGATION BAR
+------------------------------------------------------ -->
+<header>
+  <div class="container navbar">
+    <div class="brand">Raju Singh</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ------------------------------------------------------
+     HOME SECTION
+------------------------------------------------------ -->
+<section id="home" class="container">
+  <div class="hero">
+    <img src="/mnt/data/0f2a58d7-fc62-49f8-9152-a75c5ba3fea1.jpg" alt="Raju Singh Photo">
+
+    <h1>Hello, I'm Raju Singh</h1>
+    <p>I am a dedicated student who enjoys learning web development, creating UI layouts, and designing responsive websites. I focus on writing clean and modern code while improving my front-end skills.</p>
+    <p>Currently exploring CSS layouts, GitHub workflows, and real-world project building.</p>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------
+     ABOUT SECTION
+------------------------------------------------------ -->
+<section id="about" class="container about">
+
+  <img src="/mnt/data/0f2a58d7-fc62-49f8-9152-a75c5ba3fea1.jpg" alt="Raju Singh Profile Photo">
+
+  <h2>About Me</h2>
+  <p>I am an enthusiastic learner with a passion for technology and UI development. I enjoy creating visually appealing and user-friendly designs. My goal is to build modern and responsive websites that provide a smooth user experience.</p>
+  <p>I practice coding regularly and work on small projects that help me improve my creativity and logical thinking. I love exploring new design concepts and learning better coding techniques every day.</p>
+  <p>I am also improving my communication skills and teamwork abilities through student collaboration projects.</p>
+</section>
+
+<!-- ------------------------------------------------------
+     SKILLS & PROJECTS SECTION
+------------------------------------------------------ -->
+<section id="skills" class="container skills-section">
+  <h2>Skills & Projects</h2>
+
+  <div class="skills-container">
+    <div class="skill-card">
+      <h3>Web Development</h3>
+      <p>Building mobile-friendly websites using HTML and CSS with clean layout design.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>UI Designing</h3>
+      <p>Creating simple and modern user interfaces for student projects.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Mini Projects</h3>
+      <p>Dashboard UI, Portfolio website, To-do interface, and more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------------
+     CONTACT FORM SECTION
+------------------------------------------------------ -->
+<section id="contact" class="container contact">
+  <h2>Contact Me</h2>
+
+  <form>
+    <label>Name</label>
+    <input type="text" placeholder="Your name" required>
+
+    <label>Email</label>
+    <input type="email" placeholder="Your email" required>
+
+    <label>Subject</label>
+    <input type="text" placeholder="Subject" required>
+
+    <label>Message</label>
+    <textarea placeholder="Write your message..." rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- ------------------------------------------------------
+     FOOTER
+------------------------------------------------------ -->
+<footer>
+  © 2025 Raju Singh — Student Portfolio • All Rights Reserved
+</footer>
+
+</body>
+</html>
